@@ -1,0 +1,12 @@
+# A valid Impex file: header, macros, and data lines.
+$lang=en
+$productCatalog=Default
+
+INSERT_UPDATE Product;code[unique=true];name[lang=$lang];catalogVersion(catalog(id),version)[unique=true]
+;prod-001;T-Shirt;$productCatalog:Staged;
+;prod-002;Jeans;$productCatalog:Staged;
+;prod-003;"Jacket; Winter";$productCatalog:Staged;
+
+# A comment line is ignored.
+INSERT_UPDATE Category;code[unique=true];name[lang=$lang]
+;cat-001;Clothing;

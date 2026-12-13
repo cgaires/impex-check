@@ -1,0 +1,10 @@
+# An invalid Impex file: one of each error, for testing.
+$lang=en
+$unused=never-used
+$productCatalog=Default
+
+INSERT_UPDATE Product;code[unique=true];name[lang=$lang];catalogVersion(catalog(id),version)[unique=true]
+;prod-001;T-Shirt;$productCatalog:Staged
+;prod-002;Jeans
+;prod-001;T-Shirt Again;$productCatalog:Staged;
+;prod-003;Hat;$missing:Staged;
